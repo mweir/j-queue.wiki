@@ -1,1 +1,3 @@
 # J-Queue
+
+J-Queue is a Chrome extension that adds Queue functionality for j-novel.club, the website to read official licensed light novel content. Using this Chrome Extension, a user selects which Light Novels Series to follow and the extension will display the unread chapter for each of the selected series. The extension automatically updates its list as the user reads chapter or as new chapter are released.
